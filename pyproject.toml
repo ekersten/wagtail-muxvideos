@@ -1,0 +1,94 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wagtail-muxvideos"
+version = "1.0.0"
+description = "A Wagtail module for managing Mux video assets"
+readme = "README.md"
+license = "MIT"
+authors = [
+    {name = "Your Name", email = "your.email@example.com"},
+]
+keywords = ["wagtail", "mux", "video", "cms"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Web Environment",
+    "Framework :: Django",
+    "Framework :: Wagtail",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
+]
+requires-python = ">=3.8"
+dependencies = [
+    "Django>=3.2",
+    "wagtail>=4.1",
+    "requests>=2.25.0",
+]
+
+[project.optional-dependencies]
+testing = [
+    "pytest>=6.0",
+    "pytest-django>=4.0",
+    "pytest-cov>=2.0",
+    "factory-boy>=3.0",
+    "responses>=0.20.0",
+]
+dev = [
+    "black>=22.0",
+    "isort>=5.0",
+    "flake8>=4.0",
+    "pre-commit>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/ekersten/wagtail-muxvideos"
+Documentation = "https://github.com/ekersten/wagtail-muxvideos#readme"
+Repository = "https://github.com/ekersten/wagtail-muxvideos"
+"Bug Tracker" = "https://github.com/ekersten/wagtail-muxvideos/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["wagtail_muxvideos"]
+
+[tool.black]
+line-length = 88
+target-version = ['py38']
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # directories
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | build
+  | dist
+)/
+'''
+
+[tool.isort]
+profile = "black"
+multi_line_output = 3
+include_trailing_comma = true
+force_grid_wrap = 0
+use_parentheses = true
+ensure_newline_before_comments = true
+line_length = 88
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "tests.settings"
+python_files = ["test_*.py", "*_test.py", "tests.py"]
+addopts = "--cov=wagtail_muxvideos --cov-report=term-missing --cov-report=html"

@@ -1,0 +1,13 @@
+include README.md
+include LICENSE
+include CHANGELOG.md
+include PUBLISHING.md
+include LOCAL_TESTING.md
+
+recursive-include wagtail_muxvideos/static *
+recursive-include wagtail_muxvideos/templates *
+recursive-include wagtail_muxvideos/migrations *.py
+
+global-exclude *.pyc
+global-exclude __pycache__
+global-exclude .DS_Store

@@ -1,0 +1,46 @@
+# CODEOWNERS for wagtail-muxvideos
+# This file defines who should be automatically requested for review
+# when specific files or directories are modified in pull requests.
+
+# Global code owners - all files
+* @ekersten
+
+# Documentation files
+*.md @ekersten
+docs/ @ekersten
+
+# GitHub workflows and repository configuration
+.github/ @ekersten
+.github/workflows/ @ekersten
+
+# Core package code
+wagtail_muxvideos/ @ekersten
+wagtail_muxvideos/models.py @ekersten
+wagtail_muxvideos/client.py @ekersten
+wagtail_muxvideos/views.py @ekersten
+
+# Package configuration files
+pyproject.toml @ekersten
+setup.py @ekersten
+MANIFEST.in @ekersten
+
+# Tests
+tests/ @ekersten
+
+# Database migrations (require extra scrutiny)
+wagtail_muxvideos/migrations/ @ekersten
+
+# Static files and templates
+wagtail_muxvideos/static/ @ekersten
+wagtail_muxvideos/templates/ @ekersten
+
+# Template tags (core functionality)
+wagtail_muxvideos/templatetags/ @ekersten
+
+# Admin integration
+wagtail_muxvideos/wagtail_hooks.py @ekersten
+wagtail_muxvideos/admin.py @ekersten
+
+# Security-related files
+.github/dependabot.yml @ekersten
+SECURITY.md @ekersten

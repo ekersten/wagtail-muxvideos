@@ -1,0 +1,93 @@
+.mux-asset-status {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.mux-asset-status.waiting {
+    background-color: #f0f0f0;
+    color: #666;
+}
+
+.mux-asset-status.preparing {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.mux-asset-status.ready {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.mux-asset-status.errored {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.mux-playback-id {
+    font-family: monospace;
+    background-color: #f8f9fa;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.mux-asset-detail .field-row {
+    margin-bottom: 1rem;
+}
+
+.mux-asset-detail .field-label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.25rem;
+}
+
+.mux-asset-actions {
+    margin: 1rem 0;
+}
+
+.mux-asset-actions .button {
+    margin-right: 0.5rem;
+}
+
+.mux-upload-url {
+    font-family: monospace;
+    background-color: #f8f9fa;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #dee2e6;
+    word-break: break-all;
+}
+
+.mux-direct-upload-info {
+    background-color: #e7f3ff;
+    border: 1px solid #b3d9ff;
+    border-radius: 4px;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+.mux-sync-button {
+    background-color: #007cba;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.mux-sync-button:hover {
+    background-color: #005a87;
+}
+
+.mux-error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 0.75rem;
+    border-radius: 4px;
+    border: 1px solid #f5c6cb;
+    margin: 1rem 0;
+}

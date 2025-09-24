@@ -1,0 +1,65 @@
+version: 2
+updates:
+  # Python dependencies
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+    reviewers:
+      - "ekersten"
+    assignees:
+      - "ekersten"
+    commit-message:
+      prefix: "deps"
+      include: "scope"
+    labels:
+      - "dependencies"
+      - "python"
+    open-pull-requests-limit: 10
+    allow:
+      - dependency-type: "direct"
+      - dependency-type: "indirect"
+    groups:
+      django:
+        patterns:
+          - "django*"
+      wagtail:
+        patterns:
+          - "wagtail*"
+      testing:
+        patterns:
+          - "pytest*"
+          - "coverage*"
+          - "factory-boy*"
+          - "responses*"
+      linting:
+        patterns:
+          - "black"
+          - "isort"
+          - "flake8*"
+      build:
+        patterns:
+          - "build"
+          - "twine"
+          - "hatch*"
+
+  # GitHub Actions
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+    reviewers:
+      - "ekersten"
+    assignees:
+      - "ekersten"
+    commit-message:
+      prefix: "ci"
+      include: "scope"
+    labels:
+      - "dependencies"
+      - "github-actions"
+    open-pull-requests-limit: 5
