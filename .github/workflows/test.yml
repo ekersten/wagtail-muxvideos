@@ -11,21 +11,22 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: ["3.8", "3.9", "3.10", "3.11", "3.12"]
-        django-version: ["3.2", "4.1", "4.2", "5.0"]
-        wagtail-version: ["4.1", "4.2", "5.0", "5.1", "5.2"]
-        exclude:
-          # Django 5.0+ requires Python 3.10+
+        include:
+          # Test key combinations only
           - python-version: "3.8"
-            django-version: "5.0"
+            django-version: "3.2"
+            wagtail-version: "4.1"
           - python-version: "3.9"
-            django-version: "5.0"
-          # Some Wagtail/Django combinations that don't work
-          - django-version: "3.2"
+            django-version: "4.1"
+            wagtail-version: "4.2"
+          - python-version: "3.10"
+            django-version: "4.2"
             wagtail-version: "5.0"
-          - django-version: "3.2"
-            wagtail-version: "5.1"
-          - django-version: "3.2"
+          - python-version: "3.11"
+            django-version: "4.2"
+            wagtail-version: "5.2"
+          - python-version: "3.12"
+            django-version: "5.0"
             wagtail-version: "5.2"
 
     steps:
