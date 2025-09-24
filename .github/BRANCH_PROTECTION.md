@@ -17,11 +17,11 @@ This document outlines the recommended branch protection rules for the `wagtail-
 - ✅ **Require branches to be up to date before merging**
 
 **Required status checks:**
-- `test (3.8, 3.2, 4.1)` - Test with Python 3.8, Django 3.2, Wagtail 4.1
+- `test (3.8, 3.2, 4.1)` - Test with Python 3.8, Django 3.2, Wagtail 4.1 (minimum supported)
 - `test (3.9, 4.1, 4.2)` - Test with Python 3.9, Django 4.1, Wagtail 4.2
 - `test (3.10, 4.2, 5.0)` - Test with Python 3.10, Django 4.2, Wagtail 5.0
-- `test (3.11, 4.2, 5.2)` - Test with Python 3.11, Django 4.2, Wagtail 5.2
-- `test (3.12, 5.0, 5.2)` - Test with Python 3.12, Django 5.0, Wagtail 5.2
+- `test (3.11, 4.2, 5.2)` - Test with Python 3.11, Django 4.2, Wagtail 5.2 (recommended)
+- `test (3.12, 5.0, 5.2)` - Test with Python 3.12, Django 5.0, Wagtail 5.2 (latest)
 - `lint` - Code quality and formatting checks
 
 #### 3. Additional Restrictions
